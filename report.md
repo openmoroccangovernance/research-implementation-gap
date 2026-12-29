@@ -5,29 +5,25 @@ Which Moroccan laws still wait for the implementing texts (decrees, orders) that
 ## Run
 
 - Data source: `https://api.journal.openmoroccangovernment.site` (read-only)
-- As of: 2026-12-11 (the latest date observed in the corpus, not wall-clock)
-- Resolved citation edges: 269 loaded (api total 269); 3,305 unresolved edges excluded
-- Laws cited (resolved targets): 3, 3 dated; 3 with an implementing citation; 0 still waiting candidates
-- Corpus registry: 246,354 documents (176,817 works, 202,956 expressions)
+- As of: unavailable (the latest date observed in the corpus, not wall-clock)
+- Resolved citation edges: 0 loaded (api total n/a); n/a unresolved edges excluded
+- Laws cited (resolved targets): 0, 0 dated; 0 with an implementing citation; 0 still waiting candidates
+
+> **Data source unavailable.** The corpus api could not be reached; the tables below are empty and this run makes no claim about Moroccan law.
 
 ## Headline
 
-Among the 3 laws with a dated implementing citation, the median delay between the law's date and its first implementing citation is 7.0 y (p90 9.7 y). 0 laws have no implementing citation and are at least 3 years old: candidates, not confirmed gaps.
+No law in this run is both uncited by an implementing act and at least 3 years old. That is not evidence that none waits: the resolved citation graph is thin, and a law that no act cites at all never enters it.
 
 ## Delay by decade of the law
 
-| Decade | Laws | Implemented | Waiting | Median delay | p90 delay | Median waiting age | Within 3y / eligible | Share within 3y |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1990s | 2 | 2 | 0 | 7.0 y | 9.7 y | n/a | 0 / 2 | 0.0% |
-| 2000s | 1 | 1 | 0 | 7.0 y | 7.0 y | n/a | 0 / 1 | 0.0% |
+No dated law in this run.
 
 The within-3y share is a cohort measure: it only counts laws already at least three years old at the as-of date, so it is not biased by laws that are simply too young to have been cited. The median delay is not cohort-corrected and is subject to survivorship: a law only enters it once some act cites it.
 
 ## Delay by type of the first implementing act
 
-| First act type | Laws | Median delay | p90 delay | Distinct acts |
-| --- | --- | --- | --- | --- |
-| dahir | 3 | 7.0 y | 9.7 y | 4 |
+No law has a dated implementing citation in this run.
 
 ## Oldest waiting laws
 
@@ -39,7 +35,7 @@ Not answerable in this run: too few dated laws per decade to compare cohorts. Th
 
 ## Data availability
 
-- Every requested corpus endpoint answered.
+- /refs: stopped after 0 records (URLError: <urlopen error timed out> for https://api.journal.openmoroccangovernment.site/refs?filter%5Bresolved%5D=true&page%5Bsize%5D=100)
 
 Entries were joined per act id (not by paginating all 200k+ index entries); issue dates were fetched only as a fallback when an entry had no date.
 
